@@ -1,0 +1,1041 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My iPhone 17 Pro | Savings</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap');
+
+:root {
+  --gold:#e4c78b;
+  --gold2:#b99454;
+  --green:#65e6a1;
+  --red:#ff7585;
+  --bg:#08090d;
+  --card:#141720;
+  --text:#f7f5ef;
+  --muted:#9298a8;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 5%,#29200f 0,transparent 35%),
+    radial-gradient(ellipse at 90% 25%,#172032 0,transparent 35%),
+    var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  min-height:100vh;
+}
+
+button,input {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+.container {
+  max-width:1200px;
+  margin:auto;
+  padding:0 25px;
+}
+
+/* HEADER */
+
+header {
+  height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #ffffff15;
+}
+
+.logo {
+  font-family:Manrope,sans-serif;
+  font-weight:800;
+  letter-spacing:2px;
+  font-size:17px;
+}
+
+.logo span {
+  color:var(--gold);
+}
+
+.header-right {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.dot {
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 12px var(--green);
+}
+
+/* HERO */
+
+.hero {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:30px;
+  padding:65px 0 50px;
+}
+
+.tag {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:3px;
+  font-weight:800;
+  margin-bottom:18px;
+}
+
+.hero h1 {
+  font-family:Manrope,sans-serif;
+  font-size:clamp(38px,5vw,62px);
+  line-height:1.1;
+  letter-spacing:-3px;
+  margin-bottom:18px;
+}
+
+.hero h1 span {
+  color:var(--gold);
+}
+
+.hero p {
+  color:var(--muted);
+  line-height:1.8;
+  max-width:460px;
+  font-size:14px;
+}
+
+.hero-price {
+  margin-top:28px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.hero-price strong {
+  font-family:Manrope,sans-serif;
+  font-size:38px;
+  color:var(--gold);
+}
+
+.hero-price small {
+  color:var(--muted);
+  display:block;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.model {
+  border:1px solid #d6bd7a55;
+  padding:9px 16px;
+  border-radius:30px;
+  font-size:11px;
+  color:var(--gold);
+  background:#d6bd7a10;
+}
+
+/* PHONE VISUAL */
+
+.phone-area {
+  height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.phone-glow {
+  position:absolute;
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  background:#c9a45a30;
+  filter:blur(65px);
+}
+
+.phone {
+  width:155px;
+  height:305px;
+  border-radius:32px;
+  border:3px solid #777c86;
+  position:absolute;
+  box-shadow:0 30px 70px #000b;
+}
+
+.phone-back {
+  background:linear-gradient(135deg,#777c84,#252a32,#545963);
+  transform:translateX(-45px) rotate(-13deg);
+}
+
+.phone-front {
+  overflow:hidden;
+  transform:translateX(48px) rotate(9deg);
+  background:
+    radial-gradient(circle at 70% 70%,#e0ad6d,transparent 38%),
+    radial-gradient(circle at 30% 35%,#9a77a4,transparent 45%),
+    linear-gradient(140deg,#142c42,#080c18);
+}
+
+.camera {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:7px;
+  padding:10px;
+  width:78px;
+  height:78px;
+  background:#20232b;
+  border-radius:20px;
+  margin:12px;
+}
+
+.camera i {
+  background:radial-gradient(circle at 35% 35%,#9cb3d0,#080c13 60%);
+  border:3px solid #858a93;
+  border-radius:50%;
+}
+
+.apple-mark {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  color:#d5d7dc;
+  font-size:24px;
+}
+
+.dynamic {
+  position:absolute;
+  top:12px;
+  left:50%;
+  transform:translateX(-50%);
+  width:55px;
+  height:15px;
+  background:#020305;
+  border-radius:20px;
+}
+
+/* GENERAL CARDS */
+
+.section-title {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:20px;
+}
+
+.section-title h2 {
+  font-family:Manrope,sans-serif;
+  font-size:25px;
+}
+
+.section-title p {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:6px;
+}
+
+.card {
+  background:linear-gradient(145deg,#191d27,#10131a);
+  border:1px solid #ffffff15;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 15px 40px #0003;
+}
+
+.card:hover {
+  border-color:#d6bd7a55;
+}
+
+/* PROGRESS */
+
+.progress-card {
+  position:relative;
+  overflow:hidden;
+}
+
+.progress-card:after {
+  content:"";
+  position:absolute;
+  right:-80px;
+  top:-110px;
+  width:250px;
+  height:250px;
+  background:#d6bd7a0c;
+  border-radius:50%;
+}
+
+.balance-label {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.balance {
+  font-family:Manrope,sans-serif;
+  font-size:clamp(38px,5vw,52px);
+  font-weight:800;
+  margin:8px 0 20px;
+}
+
+.progress-line {
+  height:15px;
+  background:#292e39;
+  border-radius:30px;
+  overflow:hidden;
+}
+
+.progress-fill {
+  width:0%;
+  height:100%;
+  border-radius:30px;
+  background:linear-gradient(90deg,#a17b43,#f0d99c,#65e6a1);
+  box-shadow:0 0 20px #e4c78b70;
+  transition:width .6s;
+}
+
+.progress-details {
+  display:flex;
+  justify-content:space-between;
+  margin-top:13px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+.progress-details strong {
+  color:var(--gold);
+}
+
+.percent {
+  color:var(--green);
+  font-weight:800;
+}
+
+/* BUTTONS */
+
+.actions {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin:18px 0;
+}
+
+.action {
+  border:1px solid #ffffff15;
+  padding:19px;
+  border-radius:16px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  text-align:left;
+  transition:.2s;
+}
+
+.action:hover {
+  transform:translateY(-3px);
+  filter:brightness(1.2);
+}
+
+.action b {
+  display:block;
+  font-size:13px;
+}
+
+.action small {
+  display:block;
+  margin-top:5px;
+  color:#aab0bd;
+  font-size:10px;
+}
+
+.action .symbol {
+  font-size:25px;
+  width:43px;
+  height:43px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+}
+
+.deposit {
+  background:linear-gradient(120deg,#193c2a,#13241c);
+  color:var(--green);
+}
+
+.deposit .symbol {
+  background:#285b3e;
+}
+
+.withdraw {
+  background:linear-gradient(120deg,#431f2b,#25151c);
+  color:var(--red);
+}
+
+.withdraw .symbol {
+  background:#612c3a;
+}
+
+/* STATS */
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin:20px 0;
+}
+
+.stat-card {
+  min-height:145px;
+}
+
+.stat-icon {
+  font-size:21px;
+  margin-bottom:17px;
+}
+
+.stat-card p {
+  font-size:9px;
+  letter-spacing:1.5px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+.stat-card h3 {
+  font-family:Manrope,sans-serif;
+  font-size:20px;
+}
+
+/* LOWER SECTION */
+
+.lower {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:16px;
+  margin-top:20px;
+}
+
+.panel-title {
+  font-family:Manrope,sans-serif;
+  font-size:19px;
+  margin-bottom:20px;
+}
+
+.history-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:14px 0;
+  border-bottom:1px solid #ffffff12;
+}
+
+.history-row:last-child {
+  border:0;
+}
+
+.history-row small {
+  color:var(--muted);
+  display:block;
+  margin-top:4px;
+  font-size:10px;
+}
+
+.in {
+  color:var(--green);
+}
+
+.out {
+  color:var(--red);
+}
+
+.achievement {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:13px;
+  border:1px solid #ffffff12;
+  border-radius:12px;
+  margin-bottom:10px;
+  opacity:.45;
+}
+
+.achievement.unlocked {
+  opacity:1;
+  border-color:#d6bd7a77;
+  background:#d6bd7a0c;
+}
+
+.medal {
+  font-size:23px;
+  color:var(--gold);
+}
+
+.achievement b {
+  font-size:12px;
+}
+
+.achievement small {
+  display:block;
+  color:var(--muted);
+  margin-top:4px;
+}
+
+/* DIALOG */
+
+.modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:10;
+  background:#000c;
+  justify-content:center;
+  align-items:center;
+  padding:15px;
+}
+
+.modal-box {
+  background:#191d27;
+  border:1px solid #d6bd7a55;
+  border-radius:20px;
+  padding:30px;
+  width:100%;
+  max-width:390px;
+  position:relative;
+}
+
+.modal-box h2 {
+  font-family:Manrope,sans-serif;
+  margin-bottom:8px;
+}
+
+.modal-box p {
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:20px;
+}
+
+.modal-box input {
+  width:100%;
+  background:#080a10;
+  color:white;
+  border:1px solid #ffffff25;
+  border-radius:10px;
+  padding:16px;
+  font-size:19px;
+  outline:none;
+  margin-bottom:12px;
+}
+
+.confirm {
+  width:100%;
+  background:linear-gradient(100deg,#b99454,#e8d39e);
+  color:#151515;
+  padding:15px;
+  border-radius:10px;
+  font-weight:800;
+}
+
+.close {
+  position:absolute;
+  top:12px;
+  right:15px;
+  background:none;
+  color:white;
+  font-size:25px;
+  border:0;
+}
+
+#error {
+  color:var(--red);
+  font-size:12px;
+  min-height:15px;
+}
+
+footer {
+  text-align:center;
+  color:var(--muted);
+  padding:35px 0;
+  font-size:11px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+  .hero {
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .hero p {
+    margin:auto;
+  }
+
+  .hero-price {
+    justify-content:center;
+  }
+
+  .stats {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .lower {
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:500px) {
+  .container {
+    padding:0 14px;
+  }
+
+  header {
+    height:65px;
+  }
+
+  .logo {
+    font-size:13px;
+  }
+
+  .hero {
+    padding:40px 0 20px;
+  }
+
+  .hero h1 {
+    font-size:39px;
+  }
+
+  .phone-area {
+    height:300px;
+  }
+
+  .actions {
+    grid-template-columns:1fr;
+  }
+
+  .stats {
+    gap:9px;
+  }
+
+  .card {
+    padding:19px;
+  }
+
+  .stat-card h3 {
+    font-size:17px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <div class="logo">◈ MY <span>SAVINGS</span></div>
+  <div class="header-right">
+    <i class="dot"></i>
+    PLANO ATIVO
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="tag">✦ O TEU PRÓXIMO GRANDE OBJETIVO</div>
+    <h1>O teu próximo<br><span>iPhone 17 Pro.</span></h1>
+    <p>
+      Cada euro conta. Acompanha a tua evolução,
+      controla os teus depósitos e aproxima-te
+      do teu objetivo.
+    </p>
+
+    <div class="hero-price">
+      <div>
+        <small>OBJETIVO TOTAL</small>
+        <strong>600 €</strong>
+      </div>
+      <div class="model">iPhone 17 Pro</div>
+    </div>
+  </div>
+
+  <div class="phone-area">
+    <div class="phone-glow"></div>
+    <div class="phone phone-back">
+      <div class="camera"><i></i><i></i><i></i><i></i></div>
+      <div class="apple-mark">●</div>
+    </div>
+    <div class="phone phone-front">
+      <div class="dynamic"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <div>
+      <p>01 / PROGRESSO</p>
+      <h2>A tua poupança</h2>
+    </div>
+    <span class="percent" id="percent">0%</span>
+  </div>
+
+  <div class="card progress-card">
+    <div class="balance-label">SALDO DISPONÍVEL</div>
+    <div class="balance" id="balance">0,00 €</div>
+
+    <div class="progress-line">
+      <div class="progress-fill" id="progress"></div>
+    </div>
+
+    <div class="progress-details">
+      <span id="saved">0 € guardados</span>
+      <strong id="remaining">Faltam 600 €</strong>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="action deposit" onclick="openModal('deposit')">
+      <span class="symbol">＋</span>
+      <span>
+        <b>Adicionar dinheiro</b>
+        <small>Registar novo depósito</small>
+      </span>
+    </button>
+
+    <button class="action withdraw" onclick="openModal('withdraw')">
+      <span class="symbol">−</span>
+      <span>
+        <b>Retirar dinheiro</b>
+        <small>Registar levantamento</small>
+      </span>
+    </button>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <div>
+      <p>02 / ESTATÍSTICAS</p>
+      <h2>O teu desempenho</h2>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="card stat-card">
+      <div class="stat-icon">💰</div>
+      <p>TOTAL DEPOSITADO</p>
+      <h3 id="deposited">0,00 €</h3>
+    </div>
+
+    <div class="card stat-card">
+      <div class="stat-icon">💸</div>
+      <p>TOTAL LEVANTADO</p>
+      <h3 id="withdrawn">0,00 €</h3>
+    </div>
+
+    <div class="card stat-card">
+      <div class="stat-icon">⏱️</div>
+      <p>TEMPO DECORRIDO</p>
+      <h3 id="timer">0 dias</h3>
+    </div>
+
+    <div class="card stat-card">
+      <div class="stat-icon">🎯</div>
+      <p>PREVISÃO</p>
+      <h3 id="forecast">A calcular</h3>
+    </div>
+  </div>
+</section>
+
+<section class="lower">
+  <div class="card">
+    <h2 class="panel-title">📊 Histórico de movimentos</h2>
+    <div id="history">
+      <p style="color:#9298a8;font-size:13px">
+        Ainda não existem movimentos.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="panel-title">🏆 As tuas conquistas</h2>
+
+    <div class="achievement" id="a100">
+      <span class="medal">✦</span>
+      <div><b>Primeiros 100 €</b><small>O primeiro marco</small></div>
+    </div>
+
+    <div class="achievement" id="a300">
+      <span class="medal">✦</span>
+      <div><b>Metade do caminho</b><small>300 € guardados</small></div>
+    </div>
+
+    <div class="achievement" id="a500">
+      <span class="medal">✦</span>
+      <div><b>Quase lá!</b><small>500 € guardados</small></div>
+    </div>
+
+    <div class="achievement" id="a600">
+      <span class="medal">★</span>
+      <div><b>Objetivo alcançado</b><small>600 € atingidos</small></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  MY SAVINGS · O TEU OBJETIVO, AO TEU RITMO.
+</footer>
+
+</div>
+
+<!-- JANELA DE MOVIMENTOS -->
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal()">×</button>
+
+    <div class="tag">GESTÃO DA POUPANÇA</div>
+    <h2 id="modalTitle">Adicionar dinheiro</h2>
+    <p id="modalDescription">Introduz o valor que pretendes guardar.</p>
+
+    <input
+      type="number"
+      id="amount"
+      min="0.01"
+      step="0.01"
+      placeholder="Exemplo: 20"
+    >
+
+    <div id="error"></div>
+
+    <button class="confirm" onclick="confirmMovement()">
+      Confirmar movimento
+    </button>
+  </div>
+</div>
+
+<script>
+const GOAL = 600;
+const STORAGE = "mySavings17Pro";
+
+let data = JSON.parse(localStorage.getItem(STORAGE)) || {
+  deposits:0,
+  withdrawals:0,
+  startedAt:null,
+  movements:[]
+};
+
+let movementType = "deposit";
+
+function balance() {
+  return Math.round((data.deposits-data.withdrawals)*100)/100;
+}
+
+function money(value) {
+  return value.toLocaleString("pt-PT", {
+    style:"currency",
+    currency:"EUR"
+  });
+}
+
+function save() {
+  localStorage.setItem(STORAGE,JSON.stringify(data));
+}
+
+function render() {
+  let current = Math.max(0,balance());
+  let percent = Math.min(100,current/GOAL*100);
+
+  document.getElementById("balance").textContent=money(current);
+  document.getElementById("percent").textContent=percent.toFixed(1)+"%";
+  document.getElementById("progress").style.width=percent+"%";
+
+  document.getElementById("saved").textContent=money(current)+" guardados";
+
+  document.getElementById("remaining").textContent=
+    current>=GOAL ? "OBJETIVO ALCANÇADO!" :
+    "Faltam "+money(GOAL-current);
+
+  document.getElementById("deposited").textContent=money(data.deposits);
+  document.getElementById("withdrawn").textContent=money(data.withdrawals);
+
+  renderHistory();
+  renderTimer();
+  renderForecast();
+  renderAchievements(current);
+}
+
+function openModal(type) {
+  movementType=type;
+
+  document.getElementById("modalTitle").textContent=
+    type==="deposit" ? "Adicionar dinheiro" : "Retirar dinheiro";
+
+  document.getElementById("modalDescription").textContent=
+    type==="deposit" ?
+    "Quanto queres guardar na tua poupança?" :
+    "Saldo disponível: "+money(balance())+". Quanto queres retirar?";
+
+  document.getElementById("amount").value="";
+  document.getElementById("error").textContent="";
+  document.getElementById("modal").style.display="flex";
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display="none";
+}
+
+function confirmMovement() {
+  let amount=Math.round(Number(document.getElementById("amount").value)*100)/100;
+  let error=document.getElementById("error");
+
+  if(!Number.isFinite(amount)||amount<=0) {
+    error.textContent="Introduz um valor válido.";
+    return;
+  }
+
+  if(movementType==="withdraw" && amount>balance()) {
+    error.textContent="Não tens saldo suficiente para este levantamento.";
+    return;
+  }
+
+  let previous=balance();
+
+  if(movementType==="deposit") {
+    data.deposits=Math.round((data.deposits+amount)*100)/100;
+
+    if(!data.startedAt) {
+      data.startedAt=new Date().toISOString();
+    }
+  } else {
+    data.withdrawals=Math.round((data.withdrawals+amount)*100)/100;
+  }
+
+  data.movements.push({
+    type:movementType,
+    amount:amount,
+    date:new Date().toISOString()
+  });
+
+  save();
+  closeModal();
+  render();
+
+  if(movementType==="deposit" && previous<GOAL && balance()>=GOAL) {
+    alert("🎉 PARABÉNS! CONSEGUISTE OS 600 € PARA O TEU IPHONE 17 PRO!");
+  }
+}
+
+function renderHistory() {
+  let history=document.getElementById("history");
+  history.innerHTML="";
+
+  if(data.movements.length===0) {
+    history.innerHTML='<p style="color:#9298a8;font-size:13px">Ainda não existem movimentos.</p>';
+    return;
+  }
+
+  [...data.movements].reverse().forEach(item=>{
+    let row=document.createElement("div");
+    row.className="history-row";
+
+    let left=document.createElement("div");
+    let title=document.createElement("b");
+
+    title.textContent=item.type==="deposit" ? "🟢 Depósito" : "🔴 Levantamento";
+
+    let date=document.createElement("small");
+    date.textContent=new Date(item.date).toLocaleString("pt-PT");
+
+    left.append(title,date);
+
+    let value=document.createElement("b");
+    value.className=item.type==="deposit" ? "in" : "out";
+    value.textContent=(item.type==="deposit"?"+":"-")+money(item.amount);
+
+    row.append(left,value);
+    history.append(row);
+  });
+}
+
+function renderTimer() {
+  let timer=document.getElementById("timer");
+
+  if(!data.startedAt) {
+    timer.textContent="0 dias";
+    return;
+  }
+
+  let elapsed=Date.now()-new Date(data.startedAt).getTime();
+
+  let days=Math.floor(elapsed/86400000);
+  let hours=Math.floor((elapsed%86400000)/3600000);
+  let minutes=Math.floor((elapsed%3600000)/60000);
+
+  timer.textContent=`${days}d ${hours}h ${minutes}m`;
+}
+
+function renderForecast() {
+  let forecast=document.getElementById("forecast");
+  let current=balance();
+
+  if(current>=GOAL) {
+    forecast.textContent="Conseguido!";
+    return;
+  }
+
+  if(!data.startedAt || data.movements.length<2 || current<=0) {
+    forecast.textContent="A calcular";
+    return;
+  }
+
+  let elapsed=Math.max(
+    (Date.now()-new Date(data.startedAt).getTime())/86400000,
+    1
+  );
+
+  let dailyRate=current/elapsed;
+
+  if(dailyRate<=0) {
+    forecast.textContent="A calcular";
+    return;
+  }
+
+  let days=Math.ceil((GOAL-current)/dailyRate);
+  forecast.textContent=days+" dias";
+}
+
+function renderAchievements(current) {
+  [100,300,500,600].forEach(value=>{
+    let element=document.getElementById("a"+value);
+    element.classList.toggle("unlocked",current>=value);
+  });
+}
+
+render();
+
+setInterval(()=>{
+  renderTimer();
+  renderForecast();
+},60000);
+</script>
+</body>
+</html>
